@@ -93,10 +93,6 @@ class AskService:
         found = self._retriever.retrieve(question, snap)
         return {"tables": [{"key": t.key, "reason": t.reason, "score": t.score} for t in found.tables],
                 "index_source": found.index_source}
-    @property
-    def database(self) -> Database:
-        """Read access for tools like the evaluation runner, which runs reference queries."""
-        return self._db
 
     # ------------------------------------------------------------------ the main call
     def ask(self, question: str, mode: str) -> AskResult:

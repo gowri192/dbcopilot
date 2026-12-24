@@ -250,7 +250,7 @@ def test_service_is_built_lazily_and_only_once(settings, stack, monkeypatch):
 
 def test_build_service_creates_one_client_and_wires_everything(settings, monkeypatch):
     created = []
-    monkeypatch.setattr("openai.OpenAI", lambda api_key: created.append(api_key) or SimpleNamespace())
+    monkeypatch.setattr("openai.OpenAI", lambda api_key, **kwargs: created.append(api_key) or SimpleNamespace())
     assert isinstance(build_service(settings), AskService) and created == ["sk-SECRET-KEY"]
 
 

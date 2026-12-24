@@ -179,8 +179,7 @@ def test_schema_text_is_defanged_too():
 
 def test_the_schema_for_structured_output_is_strict():
     assert ANSWER_SCHEMA["additionalProperties"] is False
-    assert set(ANSWER_SCHEMA["required"]) == {"missing_requirements", "sql", "explanation"}
-
+    assert set(ANSWER_SCHEMA["required"]) == {"refused", "missing_requirements", "sql", "explanation"}
 
 # ---------------------------------------------------------------- the OpenAI wrapper (fake client)
 class FakeClient:
