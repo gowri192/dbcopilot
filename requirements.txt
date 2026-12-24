@@ -1,0 +1,8 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0
+pyodbc>=5.1 
+openai>=1.40
+sqlglot>=25
+numpy>=1.26
+python-dotenv>=1.0

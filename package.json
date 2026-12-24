@@ -1,0 +1,11 @@
+{
+  "name": "dbcopilot-frontend-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/js/*.test.mjs\""
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
